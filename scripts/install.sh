@@ -28,3 +28,6 @@ sudo apt install fzf -y
 sudo apt install ripgrep -y
 sudo apt install starship -y
 sudo apt install zoxide -y
+
+# === GPG ===
+sudo apt install pinentry-qt -y
